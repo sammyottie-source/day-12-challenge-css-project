@@ -1,1 +1,1 @@
-# day-12-css-project
+# day-12-challenge-css-project
